@@ -89,11 +89,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.interprom.rs.ico",
     "slug": "interprom",
     "status": "down",
-    "uptime": "97.77%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "96.47%",
-    "uptimeYear": "94.60%",
+    "uptime": "97.76%",
+    "uptimeDay": "96.14%",
+    "uptimeWeek": "99.45%",
+    "uptimeMonth": "96.34%",
+    "uptimeYear": "94.59%",
     "time": 1492,
     "timeDay": 263,
     "timeWeek": 700,
@@ -139,7 +139,7 @@
       "2026-11-17": 56,
       "2026-11-16": 973,
       "2026-11-18": 168,
-      "2026-11-29": 0
+      "2026-11-29": 56
     }
   },
   {
