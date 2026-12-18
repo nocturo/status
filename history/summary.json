@@ -84,17 +84,17 @@
     "url": "https://www.interprom.rs",
     "icon": "https://icons.duckduckgo.com/ip3/www.interprom.rs.ico",
     "slug": "interprom",
-    "status": "down",
-    "uptime": "97.41%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "75.46%",
-    "uptimeMonth": "86.10%",
-    "uptimeYear": "93.68%",
+    "status": "up",
+    "uptime": "97.39%",
+    "uptimeDay": "86.33%",
+    "uptimeWeek": "73.51%",
+    "uptimeMonth": "85.66%",
+    "uptimeYear": "93.64%",
     "time": 1437,
-    "timeDay": 477,
-    "timeWeek": 615,
-    "timeMonth": 625,
-    "timeYear": 1365,
+    "timeDay": 589,
+    "timeWeek": 632,
+    "timeMonth": 629,
+    "timeYear": 1363,
     "dailyMinutesDown": {
       "2026-01-11": 20,
       "2026-01-22": 22,
@@ -144,7 +144,7 @@
       "2026-12-15": 981,
       "2026-12-14": 458,
       "2026-12-16": 1035,
-      "2026-12-18": 0
+      "2026-12-18": 197
     }
   },
   {
