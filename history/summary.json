@@ -13,7 +13,7 @@
     "time": 2154,
     "timeDay": 2159,
     "timeWeek": 2710,
-    "timeMonth": 2383,
+    "timeMonth": 2397,
     "timeYear": 2198,
     "dailyMinutesDown": {
       "2026-01-11": 21,
@@ -53,7 +53,7 @@
     "time": 1127,
     "timeDay": 801,
     "timeWeek": 1161,
-    "timeMonth": 1098,
+    "timeMonth": 1104,
     "timeYear": 1123,
     "dailyMinutesDown": {
       "2025-12-29": 115,
@@ -84,17 +84,17 @@
     "url": "https://www.interprom.rs",
     "icon": "https://icons.duckduckgo.com/ip3/www.interprom.rs.ico",
     "slug": "interprom",
-    "status": "up",
+    "status": "down",
     "uptime": "97.35%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "89.09%",
     "uptimeMonth": "83.59%",
     "uptimeYear": "93.47%",
-    "time": 1418,
-    "timeDay": 608,
-    "timeWeek": 609,
-    "timeMonth": 613,
-    "timeYear": 1337,
+    "time": 1416,
+    "timeDay": 323,
+    "timeWeek": 573,
+    "timeMonth": 600,
+    "timeYear": 1334,
     "dailyMinutesDown": {
       "2026-01-11": 20,
       "2026-01-22": 22,
@@ -148,7 +148,8 @@
       "2026-12-19": 254,
       "2026-12-21": 21,
       "2026-12-20": 175,
-      "2026-12-22": 454
+      "2026-12-22": 454,
+      "2026-12-25": 0
     }
   },
   {
@@ -165,7 +166,7 @@
     "time": 823,
     "timeDay": 543,
     "timeWeek": 695,
-    "timeMonth": 715,
+    "timeMonth": 721,
     "timeYear": 875,
     "dailyMinutesDown": {
       "2026-03-03": 73,
