@@ -13,7 +13,7 @@
     "time": 2152,
     "timeDay": 2022,
     "timeWeek": 1939,
-    "timeMonth": 2413,
+    "timeMonth": 2390,
     "timeYear": 2189,
     "dailyMinutesDown": {
       "2026-01-11": 21,
@@ -53,7 +53,7 @@
     "time": 1128,
     "timeDay": 1046,
     "timeWeek": 995,
-    "timeMonth": 1148,
+    "timeMonth": 1139,
     "timeYear": 1121,
     "dailyMinutesDown": {
       "2026-01-11": 20,
@@ -85,14 +85,14 @@
     "slug": "interprom",
     "status": "down",
     "uptime": "97.28%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "87.96%",
-    "uptimeMonth": "82.94%",
-    "uptimeYear": "93.24%",
+    "uptimeDay": "96.75%",
+    "uptimeWeek": "87.50%",
+    "uptimeMonth": "82.93%",
+    "uptimeYear": "93.23%",
     "time": 1407,
     "timeDay": 703,
     "timeWeek": 569,
-    "timeMonth": 612,
+    "timeMonth": 607,
     "timeYear": 1316,
     "dailyMinutesDown": {
       "2026-01-11": 20,
@@ -150,7 +150,7 @@
       "2026-12-22": 454,
       "2026-12-25": 794,
       "2026-12-26": 420,
-      "2026-12-30": 0
+      "2026-12-30": 47
     }
   },
   {
@@ -167,7 +167,7 @@
     "time": 823,
     "timeDay": 674,
     "timeWeek": 665,
-    "timeMonth": 752,
+    "timeMonth": 746,
     "timeYear": 876,
     "dailyMinutesDown": {
       "2026-03-03": 73,
